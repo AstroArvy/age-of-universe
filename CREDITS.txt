@@ -1,0 +1,70 @@
+PONDERFISH   /   EPISODE 02
+Opening sequence • Image and data notes
+
+00:00 – 00:12   Earth to the Solar System
+Earth • NASA Blue Marble, reframed and shaded for the shot
+https://science.nasa.gov/earth/earth-atmosphere/earth-from-space-15-amazing-things-in-15-years/
+Moon • NASA Scientific Visualization Studio
+https://svs.gsfc.nasa.gov/4955
+Sun • NASA
+https://science.nasa.gov/sun/track-the-solar-cycle-with-sunspots/
+Orbital radii are approximate. Planet markers are enlarged and the orbital phases are illustrative. The background stars are decorative.
+
+00:12 – 00:20   Milky Way and Local Group
+Face-on reconstruction • ESA/Gaia, based on Gaia observations. Cropped and animated.
+https://www.cosmos.esa.int/web/gaia/milky-way
+https://www.esa.int/media/milky-way-map-by-gaia-labelled
+https://creativecommons.org/licenses/by-sa/3.0/igo/
+Andromeda • NASA/GALEX, ultraviolet
+https://apod.nasa.gov/apod/ap210718.html
+Triangulum • ESO, VLT Survey Telescope
+https://www.eso.org/public/images/eso1424a/
+The Local Group is a composite showing three principal galaxies, with approximate separations and an illustrative viewing angle.
+
+00:20 – 00:28   Local universe
+Ponderfish research catalogue, local_universe.html • 367,413 entries from 2MRS, 6dF, GAMA, SDSS and DESI. Animated projection of the supplied Cartesian coordinates, with increasing redshift selection to z = 0.105. Brightness compression and point sizes are for visibility.
+https://academic.oup.com/mnras/article/552/4/stag1867/8865304
+
+00:27 – 00:47   GOODS-South
+The transition changes from an outside view of a catalogue to a telescope view from Earth. The Webb field contains objects at many distances. The redshift applies only to the highlighted object. This is a change of viewpoint and a jump in observational coverage, not a continuous 3D survey to redshift 14.
+Field • NASA, ESA, CSA, J. Olmsted (STScI), S. Carniani (Scuola Normale Superiore), JADES Collaboration
+https://esawebb.org/images/jades5/
+JADES-GS-z14-0 inset • NASA, ESA, CSA, STScI, B. Robertson (UC Santa Cruz), B. Johnson (CfA), S. Tacchella (Cambridge), P. Cargile (CfA)
+https://esawebb.org/images/jades4/
+The marker was registered to the annotated image. The redshift uses the later ALMA measurement, rounded to 14.18.
+https://arxiv.org/abs/2409.20549
+
+00:47 – 01:07   Experiments and transition to Chapter 2
+Illustrative expansion animations, followed by Hubble imagery of SN 1994D in NGC 4526 • NASA/ESA Hubble, High-Z Supernova Search Team
+https://science.nasa.gov/asset/hubble/supernova-1994d-in-galaxy-ngc-4526/
+The chart previews observed Pantheon+ corrected apparent magnitudes versus log redshift for non-calibrators above z = 0.01. The following curves are separate model calculations for matter only, a flat 30/70 matter and cosmological constant model, and coasting, all at H0 = 70 km/s/Mpc.
+https://github.com/PantheonPlusSH0ES/DataRelease
+
+Additional images and data for Chapters 2–19
+
+NASA/ESA Hubble and the Hubble Heritage Team (STScI/AURA) • NGC 1300
+https://esahubble.org/images/opo0501a/
+NASA/ESA Hubble • M51
+https://science.nasa.gov/asset/hubble/m51-hst/
+NASA/ESA/CSA Webb • JWST Advanced Deep Extragalactic Survey, GOODS-South
+https://esawebb.org/images/JADES2/
+https://esawebb.org/images/weic2317c/
+NASA/ESA Hubble • Helix Nebula, HST and CTIO
+https://esahubble.org/images/opo0432b/
+NASA/ESA Hubble • RS Puppis
+https://esahubble.org/images/heic1323a/
+ESA and the Planck Collaboration • Cosmic microwave background
+https://www.esa.int/media/planck-s-view-of-the-cosmic-microwave-background
+https://arxiv.org/abs/1807.06209
+
+Technical notes
+
+The road journeys, orbital diagrams, particle boxes, light curves and Cepheid pulses explain concepts. Repeated galaxy images in the expansion demonstrations are visual stand-ins. The changing distances in these animations represent scale, not measured trajectories of those particular galaxies.
+
+The supernova analysis uses the public Pantheon+ and SH0ES release. The catalogue contains 1,701 light-curve measurements of 1,550 distinct Type Ia supernovae. The selection retains 1,657 records, including 77 calibrator measurements. The redshift diagrams show the 1,580 non-calibrator records above zHD = 0.01. The covariance visual uses the released matrix normalised to show correlations. The likelihood calculation uses the full selected covariance. The light-curve sketches in Chapter 12 are schematic.
+
+The expansion curves compare coasting, a flat matter-only model and a flat matter-plus-cosmological-constant model. The result shown in Chapter 17 uses 50,000 samples from the lab's joint posterior, assuming flat ΛCDM and neglecting radiation. The median age is 12.46 billion years, with a central 68% interval of 12.22 to 12.70 billion years. It is conditional on the model and calibration. The Planck comparison is a separate inference.
+https://arxiv.org/abs/2202.04077
+https://arxiv.org/abs/2112.04510
+
+Narration supplied by Ponderfish. The opening uses the earlier Ponderfish preview score. Additional original instrumental cues were generated for this episode.

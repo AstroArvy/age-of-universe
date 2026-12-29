@@ -1,0 +1,29 @@
+Verified Pantheon+SH0ES.dat 1cb0fc379ef0
+Verified Pantheon+SH0ES_STAT+SYS.cov abf806d96648
+Coasting 13.968 Gyr
+Matter only 9.312 Gyr
+30% matter + 70% Λ 13.467 Gyr
+Input, retained, calibrator light curves: 1701 1657 77
+      CID      zHD     zHEL  m_b_corr  CEPH_DIST  IS_CALIBRATOR
+0  2011fe  0.00122  0.00082   9.74571    29.1770              1
+1  2011fe  0.00122  0.00082   9.80286    29.1770              1
+2  2012cg  0.00256  0.00144  11.47030    30.8433              1
+3  2012cg  0.00256  0.00144  11.49190    30.8433              1
+4   1981B  0.00317  0.00236  11.54160    30.8338              1
+Largest covariance asymmetry 3.0000000000038676e-08
+65 -19.460923416857007 first predicted magnitude 13.908331814763269
+80 -19.010040265111567 first predicted magnitude 13.908331814763269
+Minimum χ², nominal dof 1452.0160583973272 1654
+Grid edge mass 1.0482208658861018e-89
+           H0  Omega_m      M_B  Hubble_Gyr  age_Gyr
+0.16  72.5135    0.315 -19.2735     13.1179  12.2238
+0.50  73.5179    0.332 -19.2444     13.3001  12.4594
+0.84  74.5390    0.350 -19.2149     13.4843  12.7008
+Diagnostic only: diagonal covariance
+           H0  Omega_m      M_B  Hubble_Gyr  age_Gyr
+0.16  72.6544    0.337 -19.2624     13.2302  12.1606
+0.50  73.2793    0.351 -19.2449     13.3434  12.3104
+0.84  73.9062    0.364 -19.2273     13.4581  12.4627
+H0 = 67.4   Omega_m = 0.315   age = 13.796 Gyr
+H0 = 73.5   Omega_m = 0.315   age = 12.651 Gyr
+H0 = 73.5   Omega_m = 0.332   age = 12.464 Gyr

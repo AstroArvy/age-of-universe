@@ -1,0 +1,5 @@
+# Core libraries used to generate reference/ on CPython 3.12.16, Linux.
+numpy==2.3.5
+scipy==1.17.0
+pandas==2.2.3
+matplotlib==3.10.8
